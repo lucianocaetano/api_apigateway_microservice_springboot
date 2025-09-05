@@ -6,9 +6,8 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 
 @FeignClient(
-    value="payment-service",
-    path="/api/v1/payments",
-    url="${service.payments.url}"
+    value="PAYMENTS",
+    path="/api/v1/payments"
 )
 public interface PaymentServiceRequest {
 

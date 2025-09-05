@@ -55853,3 +55853,74 @@ use --help for a list of possible options.[0m
 2025.09.04 17:24:31 INFO  time: compiled ApiGateway in 0.98s[0m
 2025.09.04 17:24:38 INFO  compiling apigateway (2 java sources)[0m
 2025.09.04 17:24:38 INFO  time: compiled ApiGateway in 0.94s[0m
+2025.09.05 11:48:40 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /home/mauro/project/microservice_springboot/ApiGateway/.metals/lsp.trace.json or /home/mauro/.cache/metals/lsp.trace.json[0m
+2025.09.05 11:48:41 INFO  logging to file /home/mauro/project/microservice_springboot/ApiGateway/.metals/metals.log[0m
+2025.09.05 11:48:41 INFO  Started: Metals version 0.11.2 in workspace '/home/mauro/project/microservice_springboot/ApiGateway' for client coc.nvim 0.0.82.[0m
+2025.09.05 11:48:41 INFO  Parse release: 17.0.15[0m
+2025.09.05 11:48:44 INFO  time: initialize in 2.75s[0m
+2025.09.05 11:48:45 INFO  Attempting to connect to the build server...[0m
+2025.09.05 11:48:45 INFO  skipping build import with status 'Installed'[0m
+2025.09.05 11:48:45 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /home/mauro/project/microservice_springboot/ApiGateway/.metals/bsp.trace.json or /home/mauro/.cache/metals/bsp.trace.json[0m
+2025.09.05 11:48:45 INFO  time: Connected to build server in 0.7s[0m
+2025.09.05 11:48:45 INFO  Connected to Build server: Bloop v1.4.13[0m
+2025.09.05 11:48:45 INFO  time: Imported build in 0.11s[0m
+2025.09.05 11:48:48 WARN  Could not find java sources in /usr/lib/jvm/src.zip, /usr/lib/jvm/lib/src.zip, /usr/lib/jvm/java-17-openjdk-amd64/src.zip, /usr/lib/jvm/java-17-openjdk-amd64/lib/src.zip. Java symbols will not be available.[0m
+2025.09.05 11:48:48 INFO  time: indexed workspace in 3.05s[0m
+2025.09.05 12:39:58 INFO  compiling apigateway (1 java source)[0m
+2025.09.05 12:39:59 INFO  time: compiled ApiGateway in 1.2s[0m
+2025.09.05 12:40:09 INFO  compiling apigateway (1 java source)[0m
+2025.09.05 12:40:09 WARN  javac exited with exit code 1[0m
+2025.09.05 12:40:09 INFO  time: compiled ApiGateway in 0.69s[0m
+2025.09.05 12:40:29 INFO  compiling apigateway (5 java sources)[0m
+2025.09.05 12:40:29 WARN  javac exited with exit code 1[0m
+2025.09.05 12:40:29 INFO  time: compiled ApiGateway in 0.43s[0m
+2025.09.05 12:40:31 INFO  compiling apigateway (5 java sources)[0m
+2025.09.05 12:40:32 WARN  javac exited with exit code 1[0m
+2025.09.05 12:40:32 INFO  time: compiled ApiGateway in 1.15s[0m
+java.util.concurrent.RejectedExecutionException: Task scala.concurrent.impl.CallbackRunnable@8aa2575 rejected from java.util.concurrent.ThreadPoolExecutor@6b0ff3c[Shutting down, pool size = 2, active threads = 2, queued tasks = 0, completed tasks = 310]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$AbortPolicy.rejectedExecution(ThreadPoolExecutor.java:2065)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.reject(ThreadPoolExecutor.java:833)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.execute(ThreadPoolExecutor.java:1365)
+	at scala.concurrent.impl.ExecutionContextImpl$$anon$4.execute(ExecutionContextImpl.scala:138)
+	at scala.concurrent.impl.CallbackRunnable.executeWithValue(Promise.scala:72)
+	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1(Promise.scala:288)
+	at scala.concurrent.impl.Promise$DefaultPromise.$anonfun$tryComplete$1$adapted(Promise.scala:288)
+	at scala.concurrent.impl.Promise$DefaultPromise.tryComplete(Promise.scala:288)
+	at scala.concurrent.Promise.complete(Promise.scala:53)
+	at scala.concurrent.Promise.complete$(Promise.scala:52)
+	at scala.concurrent.impl.Promise$DefaultPromise.complete(Promise.scala:187)
+	at scala.concurrent.impl.Promise.$anonfun$transform$1(Promise.scala:33)
+	at scala.concurrent.impl.CallbackRunnable.run(Promise.scala:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2025.09.05 14:40:48 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /home/mauro/project/microservice_springboot/ApiGateway/.metals/lsp.trace.json or /home/mauro/.cache/metals/lsp.trace.json[0m
+2025.09.05 14:40:48 INFO  logging to file /home/mauro/project/microservice_springboot/ApiGateway/.metals/metals.log[0m
+2025.09.05 14:40:48 INFO  Started: Metals version 0.11.2 in workspace '/home/mauro/project/microservice_springboot/ApiGateway' for client coc.nvim 0.0.82.[0m
+2025.09.05 14:40:48 INFO  Parse release: 17.0.15[0m
+2025.09.05 14:40:51 INFO  time: initialize in 2.52s[0m
+2025.09.05 14:40:51 INFO  Attempting to connect to the build server...[0m
+2025.09.05 14:40:51 INFO  skipping build import with status 'Installed'[0m
+2025.09.05 14:40:54 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /home/mauro/project/microservice_springboot/ApiGateway/.metals/bsp.trace.json or /home/mauro/.cache/metals/bsp.trace.json[0m
+2025.09.05 14:40:54 INFO  time: Connected to build server in 2.8s[0m
+2025.09.05 14:40:54 INFO  Connected to Build server: Bloop v1.4.13[0m
+2025.09.05 14:40:55 WARN  Could not find java sources in /usr/lib/jvm/src.zip, /usr/lib/jvm/lib/src.zip, /usr/lib/jvm/java-17-openjdk-amd64/src.zip, /usr/lib/jvm/java-17-openjdk-amd64/lib/src.zip. Java symbols will not be available.[0m
+2025.09.05 14:40:56 INFO  compiling apigateway (2 java sources)[0m
+2025.09.05 14:40:55 INFO  time: indexed workspace in 1.53s[0m
+2025.09.05 14:40:57 INFO  time: compiled ApiGateway in 1.22s[0m
+2025.09.05 14:40:57 INFO  compiling apigateway (4 java sources)[0m
+2025.09.05 14:40:58 WARN  javac exited with exit code 1[0m
+2025.09.05 14:40:58 INFO  time: compiled ApiGateway in 1.15s[0m
+2025.09.05 14:41:05 INFO  compiling apigateway (2 java sources)[0m
+2025.09.05 14:41:06 INFO  time: compiled ApiGateway in 1.11s[0m
+2025.09.05 14:41:06 INFO  compiling apigateway (4 java sources)[0m
+2025.09.05 14:41:07 WARN  javac exited with exit code 1[0m
+2025.09.05 14:41:07 INFO  time: compiled ApiGateway in 1.1s[0m
+2025.09.05 14:41:28 INFO  compiling apigateway (2 java sources)[0m
+2025.09.05 14:41:29 INFO  time: compiled ApiGateway in 1.26s[0m
+2025.09.05 14:41:30 INFO  compiling apigateway (1 java source)[0m
+2025.09.05 14:41:30 INFO  time: compiled ApiGateway in 0.93s[0m
+2025.09.05 14:49:44 INFO  compiling apigateway (1 java source)[0m
+2025.09.05 14:49:45 INFO  time: compiled ApiGateway in 1s[0m
+2025.09.05 14:50:03 INFO  compiling apigateway (1 java source)[0m
+2025.09.05 14:50:04 INFO  time: compiled ApiGateway in 1.05s[0m

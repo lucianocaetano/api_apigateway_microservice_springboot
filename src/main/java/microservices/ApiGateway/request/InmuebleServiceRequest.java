@@ -9,9 +9,8 @@ import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.PostMapping;
 
 @FeignClient(
-    value="inmueble-service",
-    path="/api/v1/properties",
-    url="${service.inmuebles.url}"
+    value="SERVER1",
+    path="/api/v1/properties"
 )
 public interface InmuebleServiceRequest {
 
